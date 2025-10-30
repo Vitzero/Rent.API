@@ -1,0 +1,7 @@
+@Rent.API_HostAddress = http://localhost:5032
+
+GET {{Rent.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
