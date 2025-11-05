@@ -6,5 +6,6 @@ namespace Rent.API.Controllers
     [Route("api/clients")]
     public class ClientsController : ControllerBase
     {
+
     }
 }
